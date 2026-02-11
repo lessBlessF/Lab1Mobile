@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+
+    <string name="full_name">Kirill Zinkevich</string>
+    <string name="title">Android Developer</string>
+
+    <string name="phone">+79199006710</string>
+    <string name="username">@nekfr</string>
+    <string name="email">kirya.zinkevich.2017@mail.ru</string>
+
+    <string name="logo_desc">Android logo</string>
+</resources>
