@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="name_text">40sp</dimen>
+    <dimen name="title_text">18sp</dimen>
+    <dimen name="contact_text">16sp</dimen>
+
+    <dimen name="logo_size">120dp</dimen>
+
+    <dimen name="padding_main">24dp</dimen>
+
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">32dp</dimen>
+</resources>
